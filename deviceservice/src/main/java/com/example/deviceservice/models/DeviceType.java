@@ -1,0 +1,24 @@
+package com.example.deviceservice.models;
+
+public enum DeviceType {
+  MOBILE,
+  LAPTOP,
+  DESKTOP,
+  TABLET,
+  SMARTWATCH,
+  ROUTER,
+  PRINTER,
+  SERVER,
+  CAMERA,
+  SPEAKER,
+  TV,
+  PROJECTOR,
+  IOT_DEVICE,
+  SENSOR,
+  MODEM,
+  SWITCH,
+  ACCESS_POINT,
+  FIREWALL,
+  STORAGE_DEVICE,
+  SMART_HOME_DEVICE
+}
